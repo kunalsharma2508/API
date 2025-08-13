@@ -28,7 +28,7 @@ app.get("/", (req, res) => {
 
 mongoose
   .connect(process.env.MONGO_URI, {
-    dbName: "NodeJs_Mastery_Course",
+    dbName: "Node_JS",
   })
   .then(() => console.log("MongoDb Connected..!"))
   .catch((err) => console.log(err));
